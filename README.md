@@ -1,6 +1,7 @@
 # FORM-21268: Resolution of Open Problem 3.6 (First) in Third-Order Bounded Arithmetic
 
 [![unsolved-science PR #4870](https://img.shields.io/badge/unsolved--science-PR%20%234870-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4870)
+[![Verify Lean 4](https://github.com/sntntHb/w11-replacement-unprovability-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/w11-replacement-unprovability-lean4/actions/workflows/verify.yml)
 
 This directory contains a complete mathematical resolution and pure Lean 4 (`v4.36.0`, `Init`-only) formalization of **Open Problem 3.6 (First)** from Alan Skelley's research proposal paper *"Some open problems in bounded arithmetic and propositional proof complexity"* (2002/2005; restated as Open Problem #1 in Skelley, CSL 2004, and Chapter 9.1 of Skelley's PhD dissertation, 2006).
 

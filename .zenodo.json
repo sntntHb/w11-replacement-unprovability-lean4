@@ -1,0 +1,16 @@
+{
+  "title": "FORM-21268: Resolution of Open Problem 3.6 (First) in Third-Order Bounded Arithmetic",
+  "description": "This directory contains a complete mathematical resolution and pure Lean 4 (v4.36.0, Init-only) formalization of Open Problem 3.6 (First) from Alan Skelley's research proposal paper \"Some open problems in bounded arithmetic and propositional proof complexity\" (2002/2005; restated as Open Problem #1 in Skelley, CSL 2004, and Chapter 9.1 of Skelley's PhD dissertation, 2006).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
