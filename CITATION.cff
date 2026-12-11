@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/w11-replacement-unprovability-lean4
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25076002"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25076002"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25076001"
+    description: "Zenodo concept DOI (all versions)"
